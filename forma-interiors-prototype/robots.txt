@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Add your sitemap URL after connecting the real domain.
+
+# Private portal should not appear in search results
+Disallow: /studio-admin.html
