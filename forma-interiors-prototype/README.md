@@ -1,4 +1,4 @@
-# FORMA Interiors — Premium Website Prototype
+# DAVE Interiors — Premium Website Prototype
 
 A responsive multi-page interior-design website concept built with plain HTML, CSS and JavaScript.
 
@@ -15,7 +15,7 @@ A responsive multi-page interior-design website concept built with plain HTML, C
 Open `index.html` in a modern browser. All pages share the same navigation and visual identity and link to one another within this website.
 
 ## Important prototype notes
-- FORMA Interiors is a fictional presentation brand. Contact details are deliberately invalid placeholders.
+- DAVE Interiors is a fictional presentation brand. Contact details are deliberately invalid placeholders.
 - The hero video is a Pexels stock-video embed/source reference; it needs an internet connection. The still-image poster remains as a fallback if video playback is unavailable. Video source: https://www.pexels.com/video/showcase-of-modern-home-interior-11630727/
 - Hero style buttons change the featured scene and messaging within the homepage hero; they do not create separate websites or pages. Scene changes use long, approximately 2.5-second cross-fades, restrained still-image movement and a clean sharp image handoff. The transition avoids blur filters to keep room details crisp. All scene imagery is illustrative stock photography.
 - Portfolio and hero images are illustrative stock visuals, not verified client projects. Replace them with approved project photography before presenting as a real business.
@@ -39,7 +39,7 @@ The homepage hero now has a separate looping video source for Modern Homes, Vint
 - SEO cannot guarantee rankings or traffic. Publish genuine project descriptions, location/service-area details, verified contact information, original images with descriptive alt text, and keep the Google Business Profile accurate.
 
 ## Before production launch
-1. Replace the FORMA demo identity, invalid contact details and illustrative copy with the actual brand's verified information.
+1. Replace the DAVE demo identity, invalid contact details and illustrative copy with the actual brand's verified information.
 2. Replace stock images/video with authorised project photography and video; the current stock assets are examples and may be hosted externally.
 3. Set the real domain, canonical URLs, sitemap and Search Console property.
 4. Configure secure API endpoints and backend validation; never expose API secrets in `site-config.js`.
